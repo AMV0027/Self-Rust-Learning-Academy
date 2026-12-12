@@ -1,0 +1,4 @@
+[package]
+name = "lab-01-text-analyzer"
+version = "0.1.0"
+edition = "2021"
