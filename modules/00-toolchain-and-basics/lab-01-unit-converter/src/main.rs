@@ -10,6 +10,14 @@ fn km_to_miles(km: f64) -> f64 {
     km * 0.621371
 }
 
+fn print_celsius_table(start: i32, end: i32){
+    for c in start..=end {
+        let f = celsius_to_fahrenheit(c as f64);
+        println!("{c}°C = {:.2}°F", f);
+    }
+
+}
+
 fn main() {
     println!("=== Rust Unit Converter ===");
     let c = 100.0;
@@ -17,6 +25,10 @@ fn main() {
 
     let f = 32.0;
     println!("{f}°F = {:.2}°C", fahrenheit_to_celsius(f));
+
+    let start = 0.0;
+    let end = 100.0;
+    print_celsius_table(start as i32, end as i32);
 
     let km = 5.0;
     println!("{km} km = {:.2} miles", km_to_miles(km));
