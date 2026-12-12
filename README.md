@@ -1,6 +1,6 @@
 # Rust Learning Academy
 
-![Banner](assets\rust-learning-guide-banner.webp)
+![Banner](/assets/rust-learning-guide-banner.webp)
 
 Welcome to the **Rust Learning Academy** — a comprehensive, practical, and progressive curriculum designed to take you from absolute Rust beginner to independently building production-oriented Rust applications.
 
